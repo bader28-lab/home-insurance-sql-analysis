@@ -2,6 +2,8 @@
 
 **Where are an insurer's contracts, what do they cost, and can the database be trusted?** A SQLite database designed from two flat files, 12 business questions answered in SQL, then reviewed after delivery: data quality checks, a load that keeps rejected rows, and queries with CTEs and window functions. A second, shorter case covers an Excel sales dashboard.
 
+### Open online: [Presentation](https://bader.page/home-insurance-sql-analysis/) &nbsp;·&nbsp; [SQL queries and results](https://bader.page/home-insurance-sql-analysis/sql.html) &nbsp;·&nbsp; [Schema and Excel dashboard](https://bader.page/home-insurance-sql-analysis/excel.html)
+
 ![Relational schema as delivered](images/schema_delivered.png)
 
 Projects 2 and 3 of the OpenClassrooms Data Analyst program · Deliverables were in French; table and column names are kept in French.
